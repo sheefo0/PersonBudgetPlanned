@@ -19,7 +19,7 @@ public class StrictBufferStrategy implements ForecastStrategy{
         long daysLift = plan.getDaysRemaining(currentDate);
 
         if (daysLift <= 0 ){
-            return plan.getDaysRemaining(currentDate);
+            return plan.getRemainingAmount();
         }
         double bufferDaily = (plan.getRemainingAmount() / daysLift) * BUFFER_MULTIPLIER;
 

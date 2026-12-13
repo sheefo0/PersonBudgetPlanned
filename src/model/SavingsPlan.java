@@ -54,7 +54,7 @@ public class SavingsPlan {
     }
 
     public double getProgressPercentage(){
-        return Math.min(100.0, currentSaved / targetAmount);
+        return Math.min(100.0, currentSaved / targetAmount *100);
     }
 
     public int getId() {

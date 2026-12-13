@@ -2,6 +2,6 @@ package exception;
 
 public class InsufficientFundsException extends Exception{
     public InsufficientFundsException(String massege){
-
+        super(massege);
     }
 }
